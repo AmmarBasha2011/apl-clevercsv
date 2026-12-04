@@ -1,0 +1,20 @@
+{
+  "name": "clevercsv",
+  "package": "clevercsv",
+  "version": "1.0.0",
+  "title": "مكتبة clevercsv — مكتبة auxiliary للغة APL للغة APL",
+  "description": "مكتبة auxiliary للغة APL. كلمات عربية للغة APL تلف حزمة auxiliary.",
+  "entry": "clevercsv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clevercsv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clevercsv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clevercsv"
+}
